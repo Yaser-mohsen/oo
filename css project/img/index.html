@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!-- saved from url=(0057)http://127.0.0.1:5500/%D8%B9%D8%A7%D9%84%D9%85%D9%8A.html -->
+<html lang="ar" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <!-- تحديد ترميز الأحرف ليدعم اللغة العربية -->
+  
+  <!-- إعدادات الشاشة لجعل الموقع متجاوباً مع الهواتف الذكية -->
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <!-- عنوان الصفحة الذي يظهر في التبويب العلوي للمتصفح -->
+  <title>عالمي</title>
+  <!-- ربط ملف التنسيق الخارجي (CSS) -->
+  <link rel="stylesheet" href="/css/worlod.css">
+</head>
+
+<body>
+  <!-- العنوان الرئيسي للصفحة -->
+  <h1>جوي</h1>
+
+  <!-- خطوط أفقية للفصل بين المحتوى -->
+  <hr class="er">
+  <hr>
+
+  <!-- بداية قسم الأنمي -->
+  <section class="ii">
+    <h2 class="ww">قسم الانمي</h2>
+    <h3><mark> الانميات الذي شاهدتها </mark></h3>
+
+    <!-- قائمة غير مرتبة (نقاط) لأسماء الأنميات وروابطها -->
+    <ul>
+      <li class="in">
+        اتاك
+        <!-- رابط لمشاهدة الأنمي يفتح في صفحة جديدة مع نص توضيحي عند تمرير الماوس -->
+        <a class="er" href="https://www.crunchyroll.com/ar/series/GR751KNZY/attack-on-titan" target="_blank" title="جميع الاجزاء هناء">رابط انمي اتاك</a>
+      </li>
+      <li class="in">قاتل الشياطين <a class="er" href="https://www.crunchyroll.com/ar/series/GY5P48XEY/demon-slayer-kimetsu-no-yaiba" target="_blank" title="جميع الاجزاء هناء">رابط انمي قاتل الشياطين</a></li>
+      <li class="in">ديث نوت <a class="er" href="https://anime-dunya.com/ar/play/1535/1" target="_blank" title="جميع الاجزاء هناء">رابط انمي ديث نوت</a></li>
+    
+      <li class="in">كأيجو8 <a class="er" href="https://www.crunchyroll.com/ar/series/GG5H5XQ7D/kaiju-no-8" target="_blank" title="جميع الاجزاء هناء">انمي كأيجو8</a></li>
+      
+      <li class="in">كينجدوم <a class="er" href="https://www.justwatch.com/eg/tv-show/kyngdwm" target="_blank" title="جميع الاجزاء كينجدوم">انمي كينجدوم</a></li>
+    </ul>
+
+    <hr>
+
+    <!-- حاوية لتقييم الأنميات -->
+    <div class="inme">
+      <!-- استخدام وسم mark لتمييز النص باللون الأصفر -->
+      <h3><mark>تقييمي للانميات الذي شاهدتهم</mark></h3>
+      <!-- قائمة مرتبة (أرقام) لترتيب الأنميات حسب الأفضلية -->
+      <ol>
+        <li>اتاك</li>
+        <li>ديث نوت</li>
+        <li>كينجدوم</li>
+        <li>قاتل الشياطين</li>
+        <li>كأيجو8</li>
+      </ol>
+    </div>
+  </section>
+
+  <hr>
+  <hr>
+
+  <!-- بداية قسم الألعاب -->
+  <section>
+    <!-- عنوان القسم مع معرف (ID) يمكن استخدامه للربط الداخلي -->
+    <h2 id="w">قسم الالعاب</h2>
+    <!-- قائمة الألعاب التي تم لعبها -->
+    <div class="games">
+
+      <ul>
+        <li>فيفا</li>
+        <li>أنتشارتد 4</li>
+        <li>كود مودرن وارفر 2</li>
+        <li>ريزنت أيفل4 ريميك</li>
+        <li>قوست اف تسوشنيما</li>
+      </ul>
+    </div>
+
+    <hr>
+
+    <h3><mark>تقييمي للالعاب الذي لعبتهم</mark></h3>
+    <!-- قائمة رقمية لتقييم الألعاب -->
+    <div class="played">
+
+      <ol>
+        <li>فيفا</li>
+        <li>قوست اف تسوشنيما</li>
+        <li>أنتشارتد 4</li>
+        <li>ريزنت أيفل4 ريميك</li>
+        <li>كود مودرن وارفر 2</li>
+      </ol>
+    </div>
+    <hr>
+  </section>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
